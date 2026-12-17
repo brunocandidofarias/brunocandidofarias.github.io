@@ -1,191 +1,204 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bruno Farias | Corretor de Imóveis em Panorama/SP</title>
-<meta name="description" content="Bruno Farias, corretor de imóveis e proprietário da Lider Imobiliária Panorama. Compra, venda, aluguel e administração de imóveis em Panorama/SP e região.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bruno Farias | Corretor de imóveis</title>
+<meta name="claude:search" content="Página de apresentação profissional de um corretor de imóveis de Panorama/SP, dono de uma imobiliária local. Mostra quem ele é, os serviços de compra, venda, aluguel e administração de imóveis, e os contatos da imobiliária. Visual em vermelho, preto e branco, com uma ilustração de casas à beira do rio. Traz a logo da imobiliária. Também chamada de site pessoal, cartão de visita digital ou landing page de corretor.">
+<meta name="description" content="Bruno Farias, corretor de imóveis e proprietário da Lider Imobiliária Panorama, em Panorama/SP. Compra, venda, aluguel e administração de imóveis.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --red:#d0201f; --red-dark:#a81716; --ink:#1a1a1a; --text:#2b2b2b; --muted:#6b6b6b;
-    --line:#e7e2dc; --cream:#faf8f5; --white:#fff;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:Inter,system-ui,sans-serif;color:var(--text);background:var(--white);line-height:1.65}
-  a{color:inherit;text-decoration:none}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-
-  nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
-  .brand{font-weight:700;letter-spacing:.3px;color:var(--ink)}
-  .brand small{display:block;font-weight:500;font-size:12px;color:var(--muted);letter-spacing:.5px}
-  nav ul{display:flex;gap:28px;list-style:none;font-size:15px;color:var(--muted)}
-  nav ul a:hover{color:var(--ink)}
-  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;font-weight:600;padding:12px 22px;border-radius:8px;transition:background .2s}
-  .btn:hover{background:var(--red-dark)}
-  .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
-  .btn.ghost:hover{background:var(--ink);color:#fff}
-  .btn.sm{padding:9px 16px;font-size:14px}
-
-  header{background:var(--cream);padding:96px 0 88px;border-bottom:1px solid var(--line)}
-  header .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:56px;align-items:center}
-  .kicker{font-size:13px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--red)}
-  h1{font-family:"Playfair Display",serif;font-size:clamp(44px,7vw,76px);line-height:1.02;color:var(--ink);margin:14px 0 20px}
-  .lead{font-size:19px;color:var(--muted);max-width:560px}
-  .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
-  .idcard{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:32px;box-shadow:0 20px 50px -30px rgba(0,0,0,.25)}
-  .monogram{width:84px;height:84px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-family:"Playfair Display",serif;font-size:32px;margin-bottom:20px}
-  .idcard h3{font-size:20px;color:var(--ink)}
-  .idcard p{color:var(--muted);font-size:15px}
-  .idcard dl{margin-top:20px;border-top:1px solid var(--line);padding-top:16px;display:grid;gap:10px;font-size:14px}
-  .idcard dt{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:1px}
-  .idcard dd{color:var(--ink);font-weight:600}
-
-  section{padding:88px 0;border-bottom:1px solid var(--line)}
-  h2{font-family:"Playfair Display",serif;font-size:clamp(32px,4.5vw,46px);line-height:1.1;color:var(--ink);margin:10px 0 14px}
-  .sub{color:var(--muted);max-width:620px;font-size:17px}
-
-  .about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
-  .about p+p{margin-top:16px}
-  .facts{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-  .fact{border:1px solid var(--line);border-radius:14px;padding:22px}
-  .fact b{display:block;font-family:"Playfair Display",serif;font-size:26px;color:var(--red)}
-  .fact span{font-size:14px;color:var(--muted)}
-
-  .services{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
-  .service{background:var(--cream);border-radius:14px;padding:26px;border:1px solid var(--line)}
-  .service .ic{font-size:26px;margin-bottom:12px}
-  .service h3{font-size:17px;color:var(--ink);margin-bottom:6px}
-  .service p{font-size:14px;color:var(--muted)}
-
-  .lider{background:var(--ink);color:#e9e9e9;border-bottom:none}
-  .lider h2{color:#fff}
-  .lider .sub{color:#b8b8b8}
-  .lider .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center}
-  .lider blockquote{border-left:3px solid var(--red);padding-left:20px;margin-top:24px;color:#d4d4d4;font-style:italic}
-
-  .contact{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
-  .ccard{border:1px solid var(--line);border-radius:14px;padding:26px}
-  .ccard small{display:block;font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin-bottom:6px}
-  .ccard a,.ccard span{font-weight:600;color:var(--ink);font-size:16px}
-  .ccard a:hover{color:var(--red)}
-
-  footer{padding:32px 0;font-size:14px;color:var(--muted)}
-  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-
-  @media (max-width:860px){
-    nav ul{display:none}
-    header .wrap,.about,.lider .wrap{grid-template-columns:1fr}
-    .services{grid-template-columns:1fr 1fr}
-    .contact{grid-template-columns:1fr}
-  }
-  @media (max-width:520px){ .services,.facts{grid-template-columns:1fr} }
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#141414,#f2f2f2);--soft:light-dark(#5a5a5a,#b9b9b9);--red:#c4161c;--redd:#9e1015;--line:light-dark(#e6e6e6,#2c2c2c);--panel:light-dark(#f5f5f5,#1b1b1b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.08;margin:0}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{background:#111;color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px;flex-wrap:wrap}
+.marca{display:flex;align-items:center;gap:10px;font-family:Archivo,sans-serif;font-weight:800;letter-spacing:.01em;text-decoration:none}
+.marca svg{width:34px;height:34px}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1;text-decoration:underline}
+.hero{background:var(--red);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center;padding-block:56px 0}
+.hero h1{font-size:clamp(38px,6vw,60px);font-weight:800}
+.hero .cargo{font-size:clamp(18px,2.2vw,22px);margin:16px 0 8px;font-weight:600}
+.hero p{max-width:34em;opacity:.95}
+.acoes{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 48px}
+.bt{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid #fff}
+.bt.cheio{background:#fff;color:var(--redd)}
+.bt:focus-visible{outline:3px solid #111;outline-offset:2px}
+.cartao{align-self:center;justify-self:end;width:100%;max-width:380px;margin-bottom:48px;background:#fff;color:#141414;border-radius:16px;box-shadow:0 24px 60px -20px rgba(0,0,0,.45);overflow:hidden}
+.cartao .topo-c{padding:26px 30px 18px;border-bottom:1px solid #ececec}
+.cartao .topo-c img{display:block;width:170px;height:auto;margin:0 auto;mix-blend-mode:multiply}
+.cartao .corpo{padding:20px 30px 24px}
+.cartao .nome{font-family:Archivo,Inter,sans-serif;font-weight:800;font-size:22px;line-height:1.15}
+.cartao .funcao{color:#5a5a5a;font-size:15px;margin-top:2px}
+.cartao dl{margin:16px 0 0;display:grid;gap:10px}
+.cartao dl div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14px;align-items:baseline}
+.cartao dt{color:#8a8a8a}
+.cartao dd{margin:0;font-weight:600}
+.cartao .faixa{background:#111;color:#fff;font-size:13px;padding:11px 30px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.cena{display:block;width:100%;height:auto;background:#111}
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:18px}
+.duas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.lead{font-size:18px}
+.servicos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:10px}
+.servicos div{background:var(--panel);padding:22px;border-radius:10px}
+.servicos svg{width:40px;height:40px;color:var(--red)}
+.servicos h3{font-size:21px;margin:12px 0 6px}
+.servicos p{margin:0;color:var(--soft)}
+.lider{background:#111;color:#fff;border:0}
+.lider .soft{color:#c9c9c9}
+.lider .topo{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center}
+.logo{background:#fff;border-radius:12px;padding:14px;width:220px}
+.logo img{display:block;width:100%;height:auto}
+@media(max-width:760px){.lider .topo{grid-template-columns:minmax(0,1fr)}.logo{width:180px}}
+.dados{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px;margin-top:26px}
+.dados b{display:block;font-size:13px;color:#ff8a8e;font-weight:600;margin-bottom:4px}
+.dados span,.dados a{font-size:17px}
+.falta{display:inline-block;border:2px dashed var(--red);color:var(--red);background:light-dark(#fff3f3,#2a1212);padding:2px 8px;border-radius:5px;font-size:14px;font-weight:600}
+.lider .falta{background:#2a1212;color:#ff8a8e;border-color:#ff8a8e}
+.contato .grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.contato .grade a,.contato .grade div{display:block;background:var(--panel);padding:20px;border-radius:10px;text-decoration:none}
+.contato small{display:block;color:var(--soft);font-size:13px;margin-bottom:4px}
+.contato strong{font-size:18px}
+footer{padding:28px 0;font-size:14px;color:var(--soft)}
+@media(max-width:760px){.hero .wrap,.duas{grid-template-columns:minmax(0,1fr)}.hero .wrap{padding-top:40px;gap:8px}.cartao{justify-self:center;max-width:360px}.acoes{margin-bottom:28px}nav{display:none}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style>
 </head>
 <body>
 
-<nav>
-  <div class="wrap">
-    <a href="#" class="brand">Bruno Farias<small>Corretor de Imóveis</small></a>
-    <ul>
-      <li><a href="#sobre">Sobre</a></li>
-      <li><a href="#servicos">Serviços</a></li>
-      <li><a href="#lider">Lider Imobiliária</a></li>
-      <li><a href="#contato">Contato</a></li>
-    </ul>
-    <a class="btn sm" href="https://wa.me/5518981882606" target="_blank" rel="noopener">WhatsApp</a>
-  </div>
-</nav>
-
 <header>
   <div class="wrap">
-    <div>
-      <div class="kicker">Panorama · SP e região</div>
-      <h1>Bruno Farias</h1>
-      <p class="lead">Corretor de imóveis e proprietário da Lider Imobiliária Panorama. Ajudo você a comprar, vender ou alugar com segurança e atendimento próximo.</p>
-      <div class="actions">
-        <a class="btn" href="https://wa.me/5518981882606" target="_blank" rel="noopener">Falar no WhatsApp</a>
-        <a class="btn ghost" href="https://www.liderimobiliariapanorama.com.br" target="_blank" rel="noopener">Ver imóveis</a>
-      </div>
-    </div>
-    <div class="idcard">
-      <div class="monogram">BF</div>
-      <h3>Bruno Farias</h3>
-      <p>Corretor de imóveis · Proprietário</p>
-      <dl>
-        <div><dt>Imobiliária</dt><dd>Lider Imobiliária Panorama</dd></div>
-        <div><dt>CRECI</dt><dd>46964-J</dd></div>
-        <div><dt>Atendimento</dt><dd>Panorama e região</dd></div>
-      </dl>
-    </div>
+    <a class="marca" href="#inicio">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 21 20 8l16 13" fill="none" stroke="#c4161c" stroke-width="4" stroke-linejoin="round"/><rect x="11" y="20" width="18" height="14" fill="#fff"/><rect x="18" y="26" width="5" height="8" fill="#111"/></svg>
+      Bruno Farias
+    </a>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#lider">A Lider</a>
+      <a href="#contato">Contato</a>
+    </nav>
   </div>
 </header>
 
-<section id="sobre">
-  <div class="wrap about">
+<div class="hero" id="inicio">
+  <div class="wrap">
     <div>
-      <div class="kicker">Sobre</div>
-      <h2>Seu patrimônio administrado de forma profissional e humanizada</h2>
-      <p class="sub">Procuramos as melhores oportunidades para um excelente negócio.</p>
+      <h1>Bruno Farias</h1>
+      <div class="cargo">Corretor de imóveis, CRECI 190487-F, e proprietário da Lider Imobiliária Panorama</div>
+      <p>Compra, venda, aluguel e administração de imóveis em Panorama/SP e região, com atendimento direto de quem conhece a cidade.</p>
+      <div class="acoes">
+        <a class="bt cheio" href="https://wa.me/5518981882606">Falar no WhatsApp</a>
+        <a class="bt" href="https://liderimobiliariapanorama.com.br/">Ver imóveis da Lider</a>
+      </div>
+    </div>
+    <div class="cartao">
+      <div class="topo-c"><img src="logo-lider.png" alt="Logo da Lider Imobiliária Panorama" width="520" height="446"></div>
+      <div class="corpo">
+        <div class="nome">Bruno Farias</div>
+        <div class="funcao">Corretor de imóveis e proprietário</div>
+        <dl>
+          <div><dt>CRECI</dt><dd>190487-F</dd></div>
+          <div><dt>Imobiliária</dt><dd>Lider Imobiliária Panorama, CRECI 46964-J</dd></div>
+          <div><dt>WhatsApp</dt><dd>(18) 98188-2606</dd></div>
+        </dl>
+      </div>
+      <div class="faixa"><span>Rua Lino Bassoli, 607</span><span>Panorama/SP</span></div>
+    </div>
+  </div>
+  <svg class="cena" viewBox="0 0 1200 140" preserveAspectRatio="none" aria-hidden="true">
+    <rect width="1200" height="140" fill="#c4161c"/>
+    <g fill="#111">
+      <path d="M0 140V92l60-34 60 34v48z"/><rect x="130" y="70" width="70" height="70"/><path d="M125 74l40-30 40 30z"/>
+      <rect x="230" y="40" width="44" height="100"/><rect x="282" y="58" width="56" height="82"/>
+      <path d="M350 140V96l50-30 50 30v44z"/><rect x="470" y="80" width="90" height="60"/><path d="M462 84l53-34 53 34z"/>
+      <rect x="590" y="30" width="40" height="110"/><rect x="636" y="52" width="48" height="88"/>
+      <path d="M700 140V98l55-32 55 32v42z"/><rect x="830" y="76" width="74" height="64"/><path d="M824 80l43-32 43 32z"/>
+      <rect x="930" y="46" width="50" height="94"/><path d="M1000 140V94l60-36 60 36v46z"/><rect x="1130" y="70" width="70" height="70"/>
+    </g>
+    <g fill="#c4161c"><rect x="238" y="52" width="8" height="10"/><rect x="258" y="52" width="8" height="10"/><rect x="238" y="74" width="8" height="10"/><rect x="258" y="74" width="8" height="10"/><rect x="598" y="44" width="8" height="10"/><rect x="614" y="44" width="8" height="10"/><rect x="598" y="66" width="8" height="10"/><rect x="614" y="66" width="8" height="10"/><rect x="940" y="60" width="8" height="10"/><rect x="960" y="60" width="8" height="10"/></g>
+    <rect y="124" width="1200" height="16" fill="#2b2b2b"/>
+  </svg>
+</div>
+
+<section id="sobre">
+  <div class="wrap duas">
+    <div>
+      <h2>Sobre mim</h2>
+      <p class="lead">Sou corretor de imóveis em Panorama/SP e dono da Lider Imobiliária Panorama. Antes do mercado imobiliário, fui atleta profissional, e levo do esporte a disciplina, a constância e o compromisso com quem confia no meu trabalho.</p>
     </div>
     <div>
-      <p>Sou Bruno Farias, corretor de imóveis e proprietário da Lider Imobiliária Panorama. Atuo em Panorama e região ajudando pessoas e empresas a tomar uma das decisões mais importantes da vida: comprar, vender ou alugar um imóvel.</p>
-      <p>Para quem compra ou aluga, meu trabalho é encontrar a opção que realmente atende à necessidade e ao orçamento. Para quem vende ou coloca o imóvel para locação, é dar visibilidade, negociar com seriedade e cuidar da administração com zelo, como se o patrimônio fosse meu.</p>
-      <p>Com uma equipe dedicada e conhecimento do mercado local, conduzo cada negócio com clareza e segurança, do primeiro contato e da assinatura do contrato até a entrega das chaves.</p>
+      <p>Na Lider, acompanho cada negociação de perto, da primeira visita à entrega das chaves, seja para quem quer comprar, vender, alugar ou deixar o seu imóvel sob administração.</p>
     </div>
   </div>
 </section>
 
 <section id="servicos">
   <div class="wrap">
-    <div class="kicker">Serviços</div>
     <h2>Como posso ajudar</h2>
-    <p class="sub">Assessoria completa em todas as etapas, com imóveis residenciais, comerciais e de lazer.</p>
-    <div class="services">
-      <div class="service"><div class="ic">🏡</div><h3>Compra</h3><p>Encontro o imóvel certo para o seu momento e o seu orçamento.</p></div>
-      <div class="service"><div class="ic">🤝</div><h3>Venda</h3><p>Divulgação, visitas e negociação para vender pelo valor justo.</p></div>
-      <div class="service"><div class="ic">🔑</div><h3>Aluguel</h3><p>Locação residencial e comercial, com segurança para proprietário e inquilino.</p></div>
-      <div class="service"><div class="ic">📋</div><h3>Administração</h3><p>Administração do seu imóvel alugado: cobrança, repasses, contratos e acompanhamento.</p></div>
+    <div class="servicos" id="lista-servicos"></div>
+  </div>
+</section>
+
+<section class="lider" id="lider">
+  <div class="wrap">
+    <div class="topo">
+      <div>
+        <h2>Lider Imobiliária Panorama</h2>
+        <p class="soft lead">Imobiliária em Panorama/SP com imóveis para comprar e alugar na cidade e na região, incluindo casas, salas comerciais, chácaras, ranchos e terrenos.</p>
+      </div>
+    </div>
+    <div class="dados">
+      <div><b>Endereço</b><span>Rua Lino Bassoli, 607, bairro Hospital<br>Panorama/SP, CEP 17984-016</span></div>
+      <div><b>CRECI da imobiliária</b><span>46964-J</span></div>
+      <div><b>Meu CRECI</b><span>190487-F</span></div>
+      <div><b>Site</b><a href="https://liderimobiliariapanorama.com.br/">liderimobiliariapanorama.com.br</a></div>
+      <div><b>Instagram</b><a href="https://www.instagram.com/liderimobiliariapanorama/">@liderimobiliariapanorama</a></div>
+      <div><b>Facebook</b><a href="https://www.facebook.com/LiderImobiliariaPanorama">LiderImobiliariaPanorama</a></div>
     </div>
   </div>
 </section>
 
-<section id="lider" class="lider">
+<section class="contato" id="contato">
   <div class="wrap">
-    <div>
-      <div class="kicker">A imobiliária</div>
-      <h2>Lider Imobiliária Panorama</h2>
-      <p class="sub">Casas, apartamentos, terrenos, salas comerciais, chácaras e ranchos em Panorama e região.</p>
-      <blockquote>Mais que uma imobiliária, somos o seu parceiro na hora de encontrar a melhor opção de imóvel.</blockquote>
-    </div>
-    <div>
-      <a class="btn" href="https://www.liderimobiliariapanorama.com.br" target="_blank" rel="noopener">Conheça os imóveis disponíveis →</a>
-    </div>
-  </div>
-</section>
-
-<section id="contato">
-  <div class="wrap">
-    <div class="kicker">Contato</div>
-    <h2>Vamos conversar</h2>
-    <p class="sub">Agende uma visita ou tire suas dúvidas.</p>
-    <div class="contact">
-      <div class="ccard"><small>WhatsApp</small><a href="https://wa.me/5518981882606" target="_blank" rel="noopener">(18) 98188-2606</a></div>
-      <div class="ccard"><small>E-mail</small><a href="mailto:liderpanorama@creci.org.br">liderpanorama@creci.org.br</a></div>
-      <div class="ccard"><small>Endereço</small><span>Rua Lino Bassoli, 607 · Hospital<br>Panorama/SP · 17984-016</span></div>
+    <h2>Fale comigo</h2>
+    <div class="grade">
+      <a href="https://wa.me/5518981882606"><small>WhatsApp e telefone da Lider</small><strong>(18) 98188-2606</strong></a>
+      <a href="mailto:liderpanorama@creci.org.br"><small>E-mail da Lider</small><strong>liderpanorama@creci.org.br</strong></a>
+      <div><small>Atendimento presencial</small><strong>Rua Lino Bassoli, 607, Panorama/SP</strong></div>
     </div>
   </div>
 </section>
 
 <footer>
-  <div class="wrap">
-    <span>© Bruno Farias · Lider Imobiliária Panorama · CRECI 46964-J</span>
-    <span>Panorama · SP</span>
-  </div>
+  <div class="wrap">Bruno Farias · Corretor de imóveis, CRECI 190487-F · Lider Imobiliária Panorama, CRECI 46964-J · Panorama/SP</div>
 </footer>
 
+<script>
+{
+  const ic = {
+    compra:'<path d="M4 20 20 6l16 14M9 17v17h22V17" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M16 34v-9h8v9" fill="none" stroke="currentColor" stroke-width="3"/>',
+    venda:'<rect x="6" y="8" width="28" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="3"/><path d="M20 26v10M13 36h14" stroke="currentColor" stroke-width="3"/><path d="M12 17h16" stroke="currentColor" stroke-width="3"/>',
+    aluguel:'<circle cx="14" cy="20" r="7" fill="none" stroke="currentColor" stroke-width="3"/><path d="M21 20h15M30 20v6M35 20v4" stroke="currentColor" stroke-width="3"/>',
+    adm:'<rect x="8" y="6" width="24" height="30" rx="2" fill="none" stroke="currentColor" stroke-width="3"/><path d="M14 15h12M14 21h12M14 27h8" stroke="currentColor" stroke-width="3"/>'
+  };
+  const servicos = [
+    ['compra','Compra','Ajudo você a encontrar o imóvel certo e cuido da negociação até a escritura.'],
+    ['venda','Venda','Avalio, anuncio e apresento o seu imóvel para compradores interessados.'],
+    ['aluguel','Aluguel','Encontro o imóvel para você morar ou trabalhar, ou o inquilino para o seu imóvel.'],
+    ['adm','Administração','Cuido do seu imóvel alugado: contrato, recebimento e acompanhamento.']
+  ];
+  document.getElementById('lista-servicos').innerHTML = servicos.map(([k,t,d]) =>
+    `<div><svg viewBox="0 0 40 40" aria-hidden="true">${ic[k]}</svg><h3>${t}</h3><p>${d}</p></div>`).join('');
+}
+</script>
 </body>
 </html>
